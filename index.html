@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velas y Jabones Artesanales 3x1 · Guía Informativa</title>
+  <meta name="description" content="Conoce el programa online Velas y Jabones Artesanales OFERTA 3x1 (4.9/5 en Hotmart, 289 evaluaciones y garantía de 7 días)." />
+  <style>
+    :root {
+      --bg: #FBF7F2;
+      --surface: #FFFFFF;
+      --ink: #231F1B;
+      --muted: #5C534A;
+      --amber: #B86B27;
+      --amber-hover: #99571D;
+      --amber-soft: #F9EDE0;
+      --sage: #2E4B3E;
+      --sage-soft: #E9F2EE;
+      --border: #E8DFD3;
+      --radius: 16px;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    .setup-banner {
+      display: none;
+      background: #FEF3C7;
+      border: 1px solid #E5B94C;
+      color: #6B4400;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      margin-bottom: 20px;
+    }
+    .setup-banner.visible { display: block; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sage);
+      background: var(--sage-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 36px rgba(35, 31, 27, 0.06);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: center;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.12;
+      margin: 14px 0 14px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 16px;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+    .hero-art {
+      background: linear-gradient(155deg, #F6E6D4 0%, #EAD4BA 55%, #D9E4DD 100%);
+      border-radius: 20px;
+      padding: 28px 20px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      border: 1px solid #E3D3BE;
+    }
+    .hero-art svg {
+      width: 136px;
+      height: 136px;
+      margin-bottom: 12px;
+    }
+    .rating-pill {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .cta-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 12px;
+      padding: 14px 22px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--amber);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(184, 107, 39, 0.28);
+    }
+    .btn-primary:hover { background: var(--amber-hover); }
+    .btn-wa {
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid #BDD2C7;
+    }
+    .btn-wa:hover { background: #DCEAE3; }
+    .trust-row {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 14px;
+      text-align: center;
+    }
+    .stat strong {
+      display: block;
+      font-size: 22px;
+      color: var(--amber);
+      line-height: 1.2;
+    }
+    .stat span {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+    }
+    .section h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      margin: 0 0 12px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .mini-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .mini-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--sage);
+    }
+    .mini-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    ul.clean {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    ul.clean li { margin-bottom: 8px; }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 13px 0;
+    }
+    details:first-of-type { border-top: 0; padding-top: 4px; }
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14.5px;
+    }
+    details p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .guarantee {
+      background: var(--sage-soft);
+      border: 1px solid #BCD3C7;
+      border-radius: 18px;
+      padding: 22px 24px;
+      text-align: center;
+      margin: 22px 0;
+    }
+    .guarantee h2 {
+      font-family: var(--font-serif);
+      margin: 0 0 8px;
+      color: var(--sage);
+      font-size: 22px;
+    }
+    .guarantee p {
+      margin: 0 auto 16px;
+      max-width: 620px;
+      color: #214034;
+      font-size: 14.5px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; padding: 26px 22px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" id="configurar">
+    <div class="setup-banner" id="setupBanner">
+      <strong>Nota para el propietario del enlace (Jorge):</strong> antes de publicar esta página, abre este archivo
+      y pega tu HotLink oficial en la línea <code>const HOTLINK_URL = "";</code> (y opcionalmente tu WhatsApp).
+      Este aviso desaparecerá automáticamente cuando lo configures.
+    </div>
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Resumen informativo · Curso online en Hotmart</span>
+        <h1>Aprende velas y jabones artesanales desde casa, paso a paso</h1>
+        <p class="lead">
+          Un programa <strong>3x1</strong> diseñado para principiantes que desean crear velas aromáticas,
+          velas navideñas y jabones artesanales (glicerina y saponificación en frío) como hobby o para lanzar
+          su primer catálogo de regalos desde casa.
+        </p>
+        <div class="cta-stack">
+          <a class="btn btn-primary" id="primaryCta" href="https://go.hotmart.com/W109327968W" target="_blank" rel="noopener noreferrer">Ver página oficial y temario →</a>
+          <a class="btn btn-wa" id="promoCta" href="https://go.hotmart.com/W109327968W?ap=01f0" target="_blank" rel="noopener noreferrer" style="display:none;">Oferta Fin de Año: $25 USD</a>
+          <a class="btn btn-wa" id="waCta" href="#configurar" style="display:none;">Tengo una duda por WhatsApp</a>
+        </div>
+        <div class="trust-row">
+          Pago seguro procesado por <strong>Hotmart</strong> · Garantía de <strong>7 días</strong> · Acceso inmediato por correo
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="80" cy="136" rx="54" ry="11" fill="#D4C2AB" />
+          <rect x="44" y="64" width="44" height="68" rx="10" fill="#FFFDF9" stroke="#CBB69C" stroke-width="2" />
+          <rect x="44" y="76" width="44" height="12" fill="#EBD2B4" />
+          <path d="M66 56 V64" stroke="#3A312A" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M66 28 C76 41 75 51 66 55 C57 51 56 41 66 28 Z" fill="#D97E2A" />
+          <path d="M66 37 C70 44 70 49 66 52 C62 49 62 44 66 37 Z" fill="#FFE09E" />
+          <rect x="82" y="92" width="40" height="40" rx="8" fill="#8EA799" stroke="#5E7769" stroke-width="2" />
+          <rect x="88" y="98" width="28" height="28" rx="5" fill="#A9BFAF" />
+          <circle cx="102" cy="112" r="6" fill="#FBF7F2" fill-opacity="0.7" />
+        </svg>
+        <div class="rating-pill">4.9 / 5 ⭐ · 289 evaluaciones</div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="stat"><strong>+120</strong><span>clases en video (+21 h)</span></div>
+      <div class="stat"><strong>3 en 1</strong><span>velas, navideñas y jabones</span></div>
+      <div class="stat"><strong>18</strong><span>bonos de regalo incluidos</span></div>
+      <div class="stat"><strong>7 días</strong><span>garantía Hotmart 100%</span></div>
+    </div>
+
+    <section class="section">
+      <h2>¿Qué incluye exactamente la Oferta 3x1?</h2>
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>1. Velas artesanales</h3>
+          <p>Técnicas base paso a paso desde cero para lograr acabados limpios, buen aroma y combustión pareja.</p>
+        </div>
+        <div class="mini-card">
+          <h3>2. Velas navideñas</h3>
+          <p>Diseños pensados para la temporada de mayor demanda en regalos personalizados y recuerdos.</p>
+        </div>
+        <div class="mini-card">
+          <h3>3. Jabones artesanales</h3>
+          <p>Dos técnicas complementarias: jabones en glicerina y saponificación en frío para armar combos.</p>
+        </div>
+      </div>
+      <ul class="clean" style="margin-top:18px;">
+        <li><strong>Sin experiencia previa:</strong> pensado para avanzar a tu ritmo desde el celular o computador.</li>
+        <li><strong>Acompañamiento incluido:</strong> 6 meses de soporte para resolver dudas mientras practicas.</li>
+        <li><strong>Pago único en Hotmart:</strong> precio máximo de referencia <strong>70,00 US$</strong> (Hotmart muestra el monto final exacto y cualquier descuento vigente en tu moneda local antes de pagar).</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Cómo recibo acceso si decido inscribirme?</summary>
+        <p>El pago se procesa directamente en Hotmart. Al confirmarse, recibes un correo automático con tu usuario para entrar al área de miembros.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si compro y veo que no es para mí?</summary>
+        <p>Tienes 7 días calendario desde la compra para solicitar el reembolso del 100% directamente desde Hotmart, sin complicaciones.</p>
+      </details>
+      <details>
+        <summary>¿Necesito comprar materiales caros antes de ver el curso?</summary>
+        <p>No. Conviene ver primero las clases iniciales y la lista recomendada de insumos para no gastar de más en moldes o esencias innecesarias.</p>
+      </details>
+      <details>
+        <summary>¿Este curso garantiza ingresos automáticos?</summary>
+        <p>No. Te enseña un oficio práctico paso a paso; generar ingresos depende de tu práctica, materiales, dedicación y ventas locales o en línea.</p>
+      </details>
+    </section>
+
+    <div class="guarantee">
+      <h2>Revisa el temario completo y la garantía de 7 días</h2>
+      <p>
+        Antes de tomar cualquier decisión, te recomendamos ver la página oficial del productor
+        (<strong>MAPO AGENCY LLC</strong>), revisar los bonos incluidos y confirmar el precio en tu moneda local.
+      </p>
+      <a class="btn btn-primary" id="bottomCta" href="#configurar">Ir a la página oficial en Hotmart →</a>
+    </div>
+
+    <footer>
+      <p>
+        <strong>Divulgación de afiliado:</strong> Esta es una página informativa independiente. Si decides inscribirte a través
+        de nuestro enlace, podríamos recibir una comisión sin ningún costo adicional para ti. Producto alojado en Hotmart
+        (ID <code>4677308</code>).
+      </p>
+      <p>Este sitio no forma parte de Meta (Instagram/Facebook) ni de TikTok, ni está respaldado por dichas plataformas.</p>
+    </footer>
+  </main>
+
+  <script>
+    // =====================================================================
+    // CONFIGURACIÓN DEL AFILIADO (ya conectado al HotLink real de Hotmart)
+    // =====================================================================
+    const HOTLINK_URL = "https://go.hotmart.com/W109327968W";
+    const PROMO_FIN_ANO_URL = "https://go.hotmart.com/W109327968W?ap=01f0"; // Oficial: válido hasta el 3 de enero de 2027
+    const PROMO_EXPIRES_UTC = Date.UTC(2027, 0, 4, 4, 59, 59); // 2027-01-03 23:59:59 UTC-5
+    const WHATSAPP_NUMBER = "";   // Opcional: código país + número sin +, ej: "573001234567"
+    const WA_MESSAGE = "Hola, vi tu página sobre el curso 3x1 de Velas y Jabones Artesanales y tengo una duda.";
+
+    (function () {
+      const setupBanner = document.getElementById("setupBanner");
+      const primaryCta = document.getElementById("primaryCta");
+      const promoCta = document.getElementById("promoCta");
+      const bottomCta = document.getElementById("bottomCta");
+      const waCta = document.getElementById("waCta");
+
+      const validHotlink = /^https:\/\/(go\.hotmart\.com|pay\.hotmart\.com)\//i.test(HOTLINK_URL.trim());
+
+      if (validHotlink) {
+        primaryCta.href = HOTLINK_URL.trim();
+        primaryCta.target = "_blank";
+        primaryCta.rel = "noopener noreferrer";
+        bottomCta.href = HOTLINK_URL.trim();
+        bottomCta.target = "_blank";
+        bottomCta.rel = "noopener noreferrer";
+      } else {
+        setupBanner.classList.add("visible");
+        const alertFn = (e) => {
+          e.preventDefault();
+          alert("Falta configurar HOTLINK_URL dentro de puente-velas.html con tu enlace oficial de Hotmart.");
+        };
+        primaryCta.addEventListener("click", alertFn);
+        bottomCta.addEventListener("click", alertFn);
+      }
+
+      if (promoCta && Date.now() <= PROMO_EXPIRES_UTC) {
+        promoCta.href = PROMO_FIN_ANO_URL;
+        promoCta.style.display = "inline-flex";
+      }
+
+      const cleanWa = WHATSAPP_NUMBER.replace(/\D/g, "");
+      if (cleanWa.length >= 8) {
+        waCta.style.display = "inline-flex";
+        waCta.href = `https://wa.me/${cleanWa}?text=${encodeURIComponent(WA_MESSAGE)}`;
+        waCta.target = "_blank";
+        waCta.rel = "noopener noreferrer";
+      }
+    })();
+  </script>
+</body>
+</html>
