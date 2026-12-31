@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Velas y Jabones Artesanales 3x1 · Guía Informativa</title>
   <meta name="description" content="Conoce el programa online Velas y Jabones Artesanales OFERTA 3x1 (4.9/5 en Hotmart, 289 evaluaciones y garantía de 7 días)." />
+  <meta property="og:title" content="Velas y Jabones Artesanales 3x1 · Guía Informativa" />
+  <meta property="og:description" content="+120 clases (+21 h), 18 bonos, 4.9/5 en Hotmart (289 evaluaciones) y garantía incondicional de 7 días." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jorggin.github.io/guias-creativas/" />
   <style>
     :root {
       --bg: #FBF7F2;
@@ -277,6 +281,9 @@
           <a class="btn btn-wa" id="promoCta" href="https://go.hotmart.com/W109327968W?ap=01f0" target="_blank" rel="noopener noreferrer" style="display:none;">Oferta Fin de Año: $25 USD</a>
           <a class="btn btn-wa" id="waCta" href="#configurar" style="display:none;">Tengo una duda por WhatsApp</a>
         </div>
+        <div class="trust-row" id="promoNote" style="display:none; color:#2E4B3E; font-weight:700; margin-top:10px;">
+          Oferta oficial de Fin de Año del productor: $25 USD (válida hasta el 3 de enero de 2027 · precio máx. regular: 70,00 US$).
+        </div>
         <div class="trust-row">
           Pago seguro procesado por <strong>Hotmart</strong> · Garantía de <strong>7 días</strong> · Acceso inmediato por correo
         </div>
@@ -402,9 +409,11 @@
         bottomCta.addEventListener("click", alertFn);
       }
 
+      const promoNote = document.getElementById("promoNote");
       if (promoCta && Date.now() <= PROMO_EXPIRES_UTC) {
         promoCta.href = PROMO_FIN_ANO_URL;
         promoCta.style.display = "inline-flex";
+        if (promoNote) promoNote.style.display = "block";
       }
 
       const cleanWa = WHATSAPP_NUMBER.replace(/\D/g, "");
